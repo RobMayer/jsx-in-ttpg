@@ -1,9 +1,13 @@
 {
     "name": "jsx-in-ttpg",
     "license": "UNLICENSE",
-    "version": "2.3.0",
+    "version": "43.0.0-rc1",
+    "repository": {
+        "type": "git",
+        "url": "git+https://github.com/RobMayer/jsx-in-ttpg.git"
+    },
     "scripts": {
-        "build": "tsup src/index.ts --format cjs,esm --dts --no-splitting",
+        "build": "tsdown src/index.ts --format cjs,esm --dts --no-splitting",
         "clean": "rm -rf ./dist",
         "lint": "tsc"
     },
@@ -13,12 +17,12 @@
     "main": "dist/index.js",
     "module": "dist/index.mjs",
     "types": "dist/index.d.ts",
-    "peerDependencies": {
-        "@tabletop-playground/api": "^0.41.0"
+    "dependencies": {
+        "@tabletop-playground/api": "github:plasticity-studios/tabletop-playground-api#beta",
+        "tsdown": "^0.23.10"
     },
     "devDependencies": {
-        "tsup": "^8.1.0",
-        "typescript": "^5.5.2"
+        "typescript": "^7.0.2"
     },
-    "packageManager": "pnpm@10.6.4+sha512.da3d715bfd22a9a105e6e8088cfc7826699332ded60c423b14ec613a185f1602206702ff0fe4c438cb15c979081ce4cb02568e364b15174503a63c7a8e2a5f6c"
+    "packageManager": "pnpm@12.29.0+sha512.deae9ae2928a517c74b622f46829a861265c024d8a26f0900d551a894f026951b8c3a8bfa09cccda152d354adae29fdea33667f67ad6b19c079450a5239a2871"
 }
