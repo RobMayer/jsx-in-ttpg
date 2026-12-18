@@ -186,8 +186,8 @@ importers:
   .:
     dependencies:
       '@tabletop-playground/api':
-        specifier: github:plasticity-studios/tabletop-playground-api#beta
-        version: https://codeload.github.com/plasticity-studios/tabletop-playground-api/tar.gz/9cc0491e282d40446fe58120a417bc8432a0db11
+        specifier: ^0.43.0
+        version: 0.43.0
       tsdown:
         specifier: ^0.23.10
         version: 0.23.10(typescript@7.0.2)
@@ -308,9 +308,8 @@ packages:
   '@rolldown/pluginutils@1.1.2':
     resolution: {integrity: sha512-9r1cDtD0TxNBF9lVoW3Xj29xy+K+6581w4SN++wpqCDp+PG7i6hL1iU6H3pxy0ULkApALahn4s8uvN/AsKAIWA==}
 
-  '@tabletop-playground/api@https://codeload.github.com/plasticity-studios/tabletop-playground-api/tar.gz/9cc0491e282d40446fe58120a417bc8432a0db11':
-    resolution: {gitHosted: true, tarball: https://codeload.github.com/plasticity-studios/tabletop-playground-api/tar.gz/9cc0491e282d40446fe58120a417bc8432a0db11}
-    version: 0.43.0
+  '@tabletop-playground/api@0.43.0':
+    resolution: {integrity: sha512-sDzL0CKEyQs0dnFhip7y1vf9EC650zsNsgKJ+b17+QqCdZfxQHWbSpZ6mJg7mQ5NrFzlyv+f6S5XpwsJKm4aqg==}
 
   '@typescript/typescript-aix-ppc64@7.0.2':
     resolution: {integrity: sha512-MTKKkWB7p/0E9xi1d1tHtZ5PiLkGEMIq88pK2CubZjOsLtYTLqhgIgi6zepFa+9GHZ6h05NMCkQxGKiPXMxXtQ==}
@@ -660,7 +659,7 @@ snapshots:
 
   '@rolldown/pluginutils@1.1.2': {}
 
-  '@tabletop-playground/api@https://codeload.github.com/plasticity-studios/tabletop-playground-api/tar.gz/9cc0491e282d40446fe58120a417bc8432a0db11': {}
+  '@tabletop-playground/api@0.43.0': {}
 
   '@typescript/typescript-aix-ppc64@7.0.2':
     optional: true
